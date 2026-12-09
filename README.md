@@ -1,16 +1,13 @@
-## Hi there 👋
+# ආයුබෝවන් 👋 I'm Akesh De Jayathunga
 
-<!--
-**kesh2k2/kesh2k2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for everyday work, from billing at a shop counter to managing courses. I also build websites, including one for a brassware manufacturer.
 
-Here are some ideas to get you started:
+### Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What I built | Language |
+| --- | --- | --- |
+| [BillPOS](https://github.com/kesh2k2/billpos) | A point-of-sale billing project. | TypeScript |
+| [Course Management System](https://github.com/kesh2k2/Course-Management-System) | A tool for managing courses. | Python |
+| [Nilakshi Brassware](https://github.com/kesh2k2/Nilakshi-Brasware) | A website for a brassware manufacturer. | HTML |
+
+[Explore my repositories →](https://github.com/kesh2k2?tab=repositories)
