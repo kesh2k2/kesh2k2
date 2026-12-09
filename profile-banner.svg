@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title"><title id="title">Akesh De Jayathunga · Developer portfolio</title><defs><linearGradient id="bg" x2="1" y2=".55" gradientUnits="objectBoundingBox"><stop stop-color="#15102c"/><stop offset="1" stop-color="#30205a"/></linearGradient><linearGradient id="ink"><stop stop-color="#ff73ba"/><stop offset=".45" stop-color="#af89ff"/><stop offset="1" stop-color="#64f7df"/></linearGradient></defs><rect width="1000" height="300" rx="18" fill="url(#bg)"/><g fill="none"><ellipse cx="795" cy="142" rx="58" ry="122" transform="rotate(-55 795 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="797.5" cy="142" rx="61.8" ry="120.4" transform="rotate(-50 797.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="800" cy="142" rx="65.6" ry="118.8" transform="rotate(-45 800 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="802.5" cy="142" rx="69.4" ry="117.2" transform="rotate(-40 802.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="805" cy="142" rx="73.2" ry="115.6" transform="rotate(-35 805 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="807.5" cy="142" rx="77" ry="114" transform="rotate(-30 807.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="810" cy="142" rx="80.8" ry="112.4" transform="rotate(-25 810 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="812.5" cy="142" rx="84.6" ry="110.8" transform="rotate(-20 812.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="815" cy="142" rx="88.4" ry="109.2" transform="rotate(-15 815 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="817.5" cy="142" rx="92.19999999999999" ry="107.6" transform="rotate(-10 817.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="820" cy="142" rx="96" ry="106" transform="rotate(-5 820 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="822.5" cy="142" rx="99.8" ry="104.4" transform="rotate(0 822.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="825" cy="142" rx="103.6" ry="102.8" transform="rotate(5 825 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="827.5" cy="142" rx="107.4" ry="101.2" transform="rotate(10 827.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="830" cy="142" rx="111.19999999999999" ry="99.6" transform="rotate(15 830 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="832.5" cy="142" rx="115" ry="98" transform="rotate(20 832.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="835" cy="142" rx="118.8" ry="96.4" transform="rotate(25 835 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="837.5" cy="142" rx="122.6" ry="94.8" transform="rotate(30 837.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="840" cy="142" rx="126.39999999999999" ry="93.2" transform="rotate(35 840 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="842.5" cy="142" rx="130.2" ry="91.6" transform="rotate(40 842.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="845" cy="142" rx="134" ry="90" transform="rotate(45 845 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="847.5" cy="142" rx="137.8" ry="88.4" transform="rotate(50 847.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="850" cy="142" rx="141.6" ry="86.8" transform="rotate(55 850 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="852.5" cy="142" rx="145.39999999999998" ry="85.19999999999999" transform="rotate(60 852.5 142)" stroke="url(#ink)" stroke-width="2.6"/>
+<ellipse cx="855" cy="142" rx="149.2" ry="83.6" transform="rotate(65 855 142)" stroke="url(#ink)" stroke-width="2.6"/></g><g font-family="Verdana,Arial,sans-serif"><circle cx="46" cy="48" r="5" fill="#68f4d9"/><text x="64" y="53" fill="#a8f7e9" font-size="16" letter-spacing="3">KESH2K2 / PORTFOLIO</text><text x="40" y="145" font-size="82" font-weight="bold" fill="#fff5ff">Akesh</text><text x="43" y="207" font-size="55" font-weight="bold" fill="#ff9bce">De Jayathunga</text><text x="46" y="262" fill="#e5d9ff" font-size="19">TypeScript  ·  Python  ·  Web development</text></g></svg>
