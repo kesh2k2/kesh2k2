@@ -1,13 +1,13 @@
-# ආයුබෝවන් 👋 I'm Akesh De Jayathunga
+![Akesh De Jayathunga — TypeScript, Python and web development](https://raw.githubusercontent.com/kesh2k2/kesh2k2/main/profile-banner.svg)
 
-I build tools for everyday work, from billing at a shop counter to managing courses. I also build websites, including one for a brassware manufacturer.
+**ආයුබෝවන් 👋** I’m Akesh. I build tools for everyday work, from billing at a shop counter to managing courses.
 
 ### Selected projects
 
-| Project | What I built | Language |
-| --- | --- | --- |
-| [BillPOS](https://github.com/kesh2k2/billpos) | A point-of-sale billing project. | TypeScript |
-| [Course Management System](https://github.com/kesh2k2/Course-Management-System) | A tool for managing courses. | Python |
-| [Nilakshi Brassware](https://github.com/kesh2k2/Nilakshi-Brasware) | A website for a brassware manufacturer. | HTML |
+| Project | What I built |
+| --- | --- |
+| 🟣 **[BillPOS](https://github.com/kesh2k2/billpos)** | A point-of-sale billing project in TypeScript. |
+| 🩵 **[Course Management System](https://github.com/kesh2k2/Course-Management-System)** | A Python tool for managing courses. |
+| 🟠 **[Nilakshi Brassware](https://github.com/kesh2k2/Nilakshi-Brasware)** | An HTML website for a brassware manufacturer. |
 
-[Explore my repositories →](https://github.com/kesh2k2?tab=repositories)
+[Explore all my repositories →](https://github.com/kesh2k2?tab=repositories)
